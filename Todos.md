@@ -1,8 +1,11 @@
 - Crème légère
 - Sel
 - Aspartame
+- Glaces
+- Crèmes chantilly
 - Musique
 - Films
+- Series
 - Youtube
 - Humanisme
 - Questionnaire d'abonnement
